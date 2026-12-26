@@ -1,148 +1,33 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:5D51E8&height=200&section=header&text=Alifandra%20Moamar%20Farizy&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=45"/>
+# Alifandra Moamar Farizy
 
-<table border="0">
-<tr>
+<hr style="height: 1px; border: 0; background-color: #30363d;">
 
-<td width="35%" align="center">
+## About
+I'm a Web Developer and Game Developer from Indonesia.  
+I enjoy building websites, creating games, and exploring new technologies.
 
-<img src="Assets/Alif.gif" width="250"/>
+<hr style="height: 1px; border: 0; background-color: #30363d;">
 
-</td>
+## Interests
+- Web Development
+- Game Development
+- UI/UX Design
+- 3D Modeling
+- Exploring New Technologies
 
-<td width="65%">
+<hr style="height: 1px; border: 0; background-color: #30363d;">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=5D51E8&width=500&lines=Front-end+Developer;Game+Developer;3D+Modeler;Thirst+for+Knowledge"/>
+## Skills
+- **Programming:** HTML, CSS, JavaScript, PHP, MySQL, C#
+- **Frameworks:** Bootstrap 4.6, Ion Auth, AdminLTE/SB Admin, CodeIgniter 3, Laravel 11, 
+- **Game Development:** Unity, Blender, CorelDRAW
+- **Tools:** Git, GitHub, VS Code
 
-</td>
+<hr style="height: 1px; border: 0; background-color: #30363d;">
 
-</tr>
-</table>
-</div>
-
----
-
-## 💜 About Me
-```php
-<?php
-
-class Developer
-{
-    public string $name = "Alifandra Moamar Farizy";
-    public string $location = "Indonesia 🇮🇩";
-
-    public array $roles = [
-        "Web Developer",
-        "Game Developer"
-    ];
-
-    public array $currentlyLearning = [
-        "Next.js",
-        "Laravel",
-        "Unity",
-        "Blender"
-    ];
-}
-
-$me = new Developer();
-
-echo "Hello, I'm {$me->name}.\n";
-echo "I'm a " . implode(" & ", $me->roles) . ".\n";
-echo "Currently learning: " . implode(", ", $me->currentlyLearning) . ".";
-?>
-```
-<!--
-> Passionate about building modern websites and immersive games.  
-> I love turning ideas into interactive digital experiences.
--->
-</div>
-
----
-
-## 📬 Contact
-
-<p align="center">
-
-<a href="mailto:alifandramf16@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-5D51E8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/thealvarchive">
-<img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/alifandra-mf">
-<img src="https://img.shields.io/badge/LinkedIn-5D51E8?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## ⚒️ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,php,codeigniter,laravel,unity,cs,net,blender,github,vscode,figma"/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=thealvarchive&background=151B23&hide_border=true&ring=5D51E8&fire=7C6CFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5D51E8&sideLabels=A89CFF&dates=8B949E"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thealvarchive&bg_color=151B23&color=FFFFFF&line=5D51E8&point=A89CFF&area=true&area_color=5D51E8&title_color=5D51E8&hide_border=true"/>
-
-</p>
-
----
-<!--
-## 🚀 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🛋 **Kinokusen Furniture** | Modern furniture e-commerce website built with **Next.js**, **Prisma**, and **MySQL**. |
-| 👻 **Unity Horror Game** | First-person horror game featuring puzzles, jump scares, inventory system, and immersive gameplay. |
-| 🌐 **Personal Website** | My personal portfolio showcasing my projects and experience. |
-| 💻 **Web Experiments** | Small web development projects for learning modern technologies. |
-
----
-
-## 🎯 Current Goals
-
-- 🌐 Become a Full Stack Web Developer
-- 🎮 Publish my first Unity Horror Game
-- 🚀 Master Next.js & Laravel
-- ☁ Learn Docker & Cloud Deployment
-- 📱 Explore Mobile App Development
-
----
--->
-## 👀 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=thealvarchive&style=for-the-badge&color=5D51E8"/>
-
-</p>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5D51E8,100:312E81&height=110&section=footer"/>
-
-</div>
+## Currently Learning
+- Codeigniter 3
+- aaPanel
+- Laravel
+- Blender
